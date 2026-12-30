@@ -1,4 +1,4 @@
-# NOVA Calculator
+# Calculator
 
 A responsive, polished calculator built with HTML, CSS and vanilla JavaScript.
 
