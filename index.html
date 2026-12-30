@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Nova — Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Nova calculator home"><span
+          class="brand-mark">✳</span><span>CALCULATOR</span></a>
+      <div class="top-actions">
+        <span class="status"><i></i> ALL SYSTEMS READY</span>
+        <button class="icon-button" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☼</button>
+      </div>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow">PRECISION, REIMAGINED</div>
+      <h1>Make every<br><span>number count.</span></h1>
+      <p>A beautifully simple space for calculations, quick thinking, and clear results.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="calculator-card">
+        <div class="card-head">
+          <div>
+            <div class="micro-label">STANDARD MODE</div>
+            <div class="mode-title">Calculator</div>
+          </div>
+          <div class="live-pill"><span></span> LIVE</div>
+        </div>
+        <div class="display" aria-live="polite">
+          <div class="expression" id="expression">Ready when you are</div>
+          <div class="result" id="display">0</div>
+          <div class="display-foot"><span id="memoryIndicator">MEMORY EMPTY</span><span id="displayHint">ENTER AN
+              EXPRESSION</span></div>
+        </div>
+        <div class="keypad">
+          <button class="key utility" data-action="clear">AC</button>
+          <button class="key utility" data-action="sign">+/−</button>
+          <button class="key utility" data-action="percent">%</button>
+          <button class="key operator" data-op="÷">÷</button>
+
+          <button class="key" data-num="7">7</button><button class="key" data-num="8">8</button><button class="key"
+            data-num="9">9</button><button class="key operator" data-op="×">×</button>
+          <button class="key" data-num="4">4</button><button class="key" data-num="5">5</button><button class="key"
+            data-num="6">6</button><button class="key operator" data-op="−">−</button>
+          <button class="key" data-num="1">1</button><button class="key" data-num="2">2</button><button class="key"
+            data-num="3">3</button><button class="key operator" data-op="+">+</button>
+          <button class="key utility" data-action="backspace" aria-label="Backspace">⌫</button><button class="key"
+            data-num="0">0</button><button class="key" data-action="decimal">.</button><button class="key equals"
+            data-action="equals">=</button>
+        </div>
+        <div class="memory-row">
+          <span>MEMORY</span>
+          <button data-action="mc">MC</button><button data-action="mr">MR</button><button
+            data-action="mplus">M+</button><button data-action="mminus">M−</button><button data-action="ms">MS</button>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="panel-heading">
+          <div>
+            <div class="micro-label">YOUR WORKSPACE</div>
+            <h2>Recent activity</h2>
+          </div><button id="clearHistory" class="text-button">Clear all</button>
+        </div>
+        <div id="history" class="history-list">
+          <div class="empty-state"><span class="empty-icon">↗</span><strong>No calculations yet</strong><small>Your
+              recent results will appear here.</small></div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-icon">⌘</div>
+          <div><strong>Quick tip</strong>
+            <p>Use your keyboard to calculate. Press <kbd>Enter</kbd> for the result and <kbd>Esc</kbd> to clear.</p>
+          </div>
+        </div>
+        <div class="panel-footer"><span>BUILT FOR CLARITY</span><span>V 1.0.0</span></div>
+      </aside>
+    </section>
+    <footer class="footer"><span>© 2026 NOVA CALCULATOR</span><span>DESIGNED FOR THE DETAILS.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
